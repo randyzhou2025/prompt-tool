@@ -3,9 +3,10 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+      args:
+        VITE_BASE_PATH: ${VITE_BASE_PATH:-/prompt-tool/}
     image: prompt-tool-web:latest
     container_name: prompt_tool_web
     restart: unless-stopped
     ports:
       - "127.0.0.1:3020:80"
-
