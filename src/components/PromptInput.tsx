@@ -8,7 +8,7 @@ interface PromptInputProps {
   onUseExample: (value: string) => void;
 }
 
-const examples = ["帮我写个周报", "帮我写一篇小红书文案", "帮我优化简历里的项目经历", "帮我做一个活动方案"];
+const examples = ["帮我写一篇周报", "帮我写一段推广文案", "帮我优化简历里的项目经历", "帮我做一个活动方案"];
 
 export function PromptInput({ value, error, onChange, onSubmit, onUseExample }: PromptInputProps) {
   return (
@@ -21,7 +21,7 @@ export function PromptInput({ value, error, onChange, onSubmit, onUseExample }: 
       <textarea
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        placeholder="例如：帮我写一篇小红书文案"
+        placeholder="例如：帮我写一篇周报"
         maxLength={300}
         className="min-h-40 w-full resize-y rounded-md border border-neutral-200 bg-neutral-50 px-3 py-3 text-base leading-7 text-neutral-900 outline-none transition placeholder:text-neutral-400 focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/15"
       />
@@ -59,4 +59,3 @@ export function PromptInput({ value, error, onChange, onSubmit, onUseExample }: 
     </section>
   );
 }
-
