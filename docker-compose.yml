@@ -1,0 +1,11 @@
+services:
+  prompt_tool_web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: prompt-tool-web:latest
+    container_name: prompt_tool_web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3020:80"
+
